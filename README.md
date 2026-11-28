@@ -11,6 +11,9 @@ It comes in two versions, each a single file:
 | [ollamagui.py](ollamagui.py) | Linux | Python 3 + PyQt6 (or PyQt5) |
 | [ollamagui.ps1](ollamagui.ps1) | Windows | PowerShell 5.1 + Windows Forms |
 
+<img width="1010" height="801" alt="image" src="https://github.com/user-attachments/assets/ef49fce3-afa3-4763-83cc-95f6a1858a0b" />
+
+
 ## Features
 
 - **Start and stop the server** with your settings applied. Each option maps to an `OLLAMA_*` environment
